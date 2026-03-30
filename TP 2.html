@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Emploi du temps - IAIL S2</title>
+
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        padding: 20px;
+        background-color: #f4f4f9;
+    }
+
+    /* Header & Logo */
+    .header {
+        text-align: center;
+        margin-bottom: 30px;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .logo-container {
+        margin-bottom: 15px;
+    }
+
+    /* Updated styling for your logo file */
+    .university-logo {
+        width: 150px; /* Adjusted size */
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .header h2 {
+        margin: 10px 0 5px 0;
+        color: #2c3e50;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    /* Table Styling */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        table-layout: fixed;
+        background: white;
+    }
+
+    th, td {
+        border: 1px solid #bdc3c7;
+        text-align: center;
+        padding: 12px;
+        height: 100px;
+        vertical-align: middle;
+    }
+
+    th {
+        background-color: #2c3e50;
+        color: white;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.9em;
+    }
+
+    .day {
+        font-weight: bold;
+        background-color: #ecf0f1;
+        color: #2c3e50;
+        width: 100px;
+    }
+
+    /* Course Elements */
+    .subject {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+
+    .tp {
+        display: block;
+        color: #e74c3c;
+        font-weight: bold;
+        font-size: 0.85em;
+        margin: 4px 0;
+    }
+
+    /* Prof Links */
+    a {
+        display: inline-block;
+        margin-top: 5px;
+        text-decoration: none;
+        color: #27ae60;
+        font-size: 0.85em;
+        font-style: italic;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    .empty {
+        background-color: #fafafa;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <div class="logo-container">
+        <img src="logo.jpg" alt="Logo Université" class="university-logo">
+    </div>
+    <h2>Emploi Du Temps « Provisoire » – IAIL S2</h2>
+    <p>Année Universitaire 2025-2026</p>
+</div>
+
+<table>
+    <tr>
+        <th>Heure</th>
+        <th>09h - 10h30</th>
+        <th>10h30 - 12h</th>
+        <th>12h15 - 13h45</th>
+        <th>13h45 - 15h15</th>
+        <th>15h30 - 17h</th>
+        <th>17h - 18h30</th>
+    </tr>
+
+    <tr>
+        <td class="day">Lundi</td>
+        <td>
+            <span class="subject">Programmation Python 2 (Cours)</span>
+            <a href="message_Prof.html">Prof M. Laraqui</a>
+        </td>
+        <td>
+            <span class="subject">Algorithmes et Prog C2 (Cours)</span>
+            <a href="message_Prof.html">Prof H. Oudani</a>
+        </td>
+        <td class="empty"></td>
+        <td>
+            <span class="subject">Algorithmes C2</span>
+            <span class="tp">TD/TP Grp1 - Salle P2</span>
+            <a href="message_Prof.html">Prof H. Oudani</a>
+        </td>
+        <td>
+            <span class="subject">Programmation Python 2</span>
+            <span class="tp">TD/TP Grp3 - Salle P2</span>
+            <a href="message_Prof.html">Prof A. Elouardi</a>
+        </td>
+        <td>
+            <span class="subject">Programmation Python 2</span>
+            <span class="tp">TD/TP Grp2 - Salle P2</span>
+            <a href="message_Prof.html">Prof A. Elouardi</a>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="day">Mardi</td>
+        <td>
+            <span class="subject">Programmation Python 2</span>
+            <span class="tp">TD/TP Grp1 - Salle P2</span>
+            <a href="message_Prof.html">Prof A. Elouardi</a>
+        </td>
+        <td class="empty"></td>
+        <td>
+            <span class="subject">Digital Skills & IA (Cours)</span>
+            <a href="message_Prof.html">Prof A. Elouardi</a>
+        </td>
+        <td>
+            <span class="subject">Digital Skills & IA</span>
+            <span class="tp">TD/TP - Amphi A</span>
+            <a href="message_Prof.html">Prof A. Elouardi</a>
+        </td>
+        <td class="empty"></td>
+        <td class="empty"></td>
+    </tr>
+
+    <tr>
+        <td class="day">Mercredi</td>
+        <td class="empty"></td>
+        <td class="empty"></td>
+        <td class="empty"></td>
+        <td>
+            <span class="subject">Algorithmes C2</span>
+            <span class="tp">TD/TP Grp2 - Salle P2</span>
+            <a href="message_Prof.html">Prof H. Oudani</a>
+        </td>
+        <td>
+            <span class="subject">Algèbre 2 (TD)</span>
+            <a href="message_Prof.html">Prof I. Boutaayamo</a>
+        </td>
+        <td>
+            <span class="subject">Analyse 2 (TD)</span>
+            <a href="message_Prof.html">Prof A. Hadri</a>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="day">Jeudi</td>
+        <td>
+            <span class="subject">Traitement du signal (Cours)</span>
+            <a href="message_Prof.html">Prof H. Azzahhafi</a>
+        </td>
+        <td>
+            <span class="subject">Traitement du signal (TD)</span>
+            <a href="message_Prof.html">Prof H. Azzahhafi</a>
+        </td>
+        <td class="empty"></td>
+        <td class="empty"></td>
+        <td class="empty"></td>
+        <td class="empty"></td>
+    </tr>
+
+    <tr>
+        <td class="day">Vendredi</td>
+        <td>
+            <span class="subject">Algèbre 2 (Cours)</span>
+            <a href="message_Prof.html">Prof I. Boutaayamo</a>
+        </td>
+        <td>
+            <span class="subject">Analyse 2 (Cours)</span>
+            <a href="message_Prof.html">Prof A. Hadri</a>
+        </td>
+        <td class="empty"></td>
+        <td class="empty"></td>
+        <td class="empty"></td>
+        <td class="empty"></td>
+    </tr>
+
+    <tr>
+        <td class="day">Samedi</td>
+        <td class="empty"></td>
+        <td class="empty"></td>
+        <td class="empty"></td>
+        <td>
+            <span class="subject">Programmation Web 1</span>
+            <span class="tp">TD/TP Grp2 - Salle P2</span>
+            <a href="message_Prof.html">Prof K.Omari</a>
+        </td>
+        <td>
+            <span class="subject">Programmation Web 1 (Cours)</span>
+            <a href="message_Prof.html">Prof K. Omari</a>
+        </td>
+        <td>
+            <span class="subject">Programmation Web 1</span>
+            <span class="tp">TD/TP Grp1 - Salle P2</span>
+            <a href="message_Prof.html">Prof K. Omari</a>
+        </td>
+    </tr>
+
+</table>
+
+</body>
+</html>
