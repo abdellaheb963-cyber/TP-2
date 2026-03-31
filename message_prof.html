@@ -4,25 +4,22 @@
     <meta charset="UTF-8">
     <title>Contacter le Professeur</title>
     <style>
-        /* This section centers everything on the screen */
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #f4f4f9;
             margin: 0;
             display: flex;
-            justify-content: center; /* Horizontal centering */
-            align-items: center;     /* Vertical centering */
-            min-height: 100vh;       /* Uses full height of the browser */
+            justify-content: center; 
+            align-items: center;    
+            min-height: 100vh;       
         }
-
-        /* The "Cadre" (Frame) for the form */
         .form-container {
             background-color: white;
             padding: 30px;
             border-radius: 8px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.1);
             width: 100%;
-            max-width: 400px; /* Keeps the form from getting too wide */
+            max-width: 400px; 
         }
 
         h2 {
@@ -30,14 +27,12 @@
             color: #2c3e50;
             margin-top: 0;
         }
-
         label {
             font-weight: bold;
             color: #34495e;
             display: block;
             margin-bottom: 5px;
         }
-
         input[type="text"],
         input[type="email"],
         textarea {
@@ -46,10 +41,9 @@
             margin-bottom: 20px;
             border: 1px solid #bdc3c7;
             border-radius: 4px;
-            box-sizing: border-box; /* Ensures padding doesn't affect width */
+            box-sizing: border-box; 
             font-family: inherit;
         }
-
         input[type="submit"] {
             width: 100%;
             background-color: #27ae60;
@@ -62,14 +56,12 @@
             font-weight: bold;
             transition: background-color 0.3s;
         }
-
         input[type="submit"]:hover {
             background-color: #219150;
         }
     </style>
 </head>
 <body>
-
     <div class="form-container">
         <h2>Envoyer un message</h2>
         <form>
@@ -81,10 +73,8 @@
 
             <label for="message">Message :</label>
             <textarea id="message" name="message" rows="5" placeholder="Votre message ici..."></textarea>
-
             <input type="submit" value="Envoyer le message">
         </form>
     </div>
-
 </body>
 </html>
